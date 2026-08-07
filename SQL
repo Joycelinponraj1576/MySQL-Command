@@ -1,0 +1,5 @@
+INSERT INTO students (name, age, city)
+VALUES
+('Amit', 21, 'Delhi'),
+('Priya', 19, 'Pune'),
+('Sneha', 22, 'Chennai');
